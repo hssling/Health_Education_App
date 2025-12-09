@@ -1,0 +1,2 @@
+#!/usr/bin/env bash
+exec "/mnt/c/Program Files/Java/jdk-17/bin/javac.exe" "$@"

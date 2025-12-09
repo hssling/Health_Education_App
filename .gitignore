@@ -1,0 +1,41 @@
+## Build
+/.gradle
+/build
+**/build
+/.idea
+/.vscode
+*.iml
+
+## Gradle wrapper
+/gradle/wrapper/gradle-wrapper.jar
+
+## Local configuration
+/local.properties
+*.keystore
+*.jks
+.venv/
+
+## Log files
+*.log
+
+## OS generated
+.DS_Store
+Thumbs.db
+
+## Kotlin/Java
+*.class
+*.apk
+*.ap_
+*.aab
+*.dex
+*.jar
+*.war
+*.ear
+
+## Reports and caches
+/.cxx
+/.externalNativeBuild
+/captures
+
+## Misc
+*.orig
